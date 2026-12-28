@@ -288,6 +288,9 @@ const fileIcons: FileIcons = {
       '.blitz.config.compiled.js',
     ],
   },
+  'blood-config': {
+    fileNames: ['package.blood', 'workspace.blood'],
+  },
   'blood': {
     languageIds: ['blood'],
     fileExtensions: ['blood'],
