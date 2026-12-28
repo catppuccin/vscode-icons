@@ -288,6 +288,10 @@ const fileIcons: FileIcons = {
       '.blitz.config.compiled.js',
     ],
   },
+  'blood': {
+    languageIds: ['blood'],
+    fileExtensions: ['blood'],
+  },
   'bower': {
     fileNames: [
       '.bowerrc',
